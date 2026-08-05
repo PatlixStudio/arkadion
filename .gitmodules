@@ -1,0 +1,6 @@
+[submodule "arkadion-backend"]
+	path = arkadion-backend
+	url = git@github.com:PatlixStudio/arkadion-backend.git
+[submodule "arkadion-frontend"]
+	path = arkadion-frontend
+	url = git@github.com:PatlixStudio/arkadion-frontend.git
